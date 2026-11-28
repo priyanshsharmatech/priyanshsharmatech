@@ -1,64 +1,55 @@
-<!-- Header banner -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Priyansh%20Sharma&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20Developer%20%7C%20AI-Integrated%20Web%20Apps&descSize=18&descAlignY=58" width="100%" alt="Priyansh Sharma banner" />
+<img src="assets/header.svg" width="100%" alt="Priyansh Sharma - Full-Stack Developer | AI-Integrated Web Apps" />
 
 <a href="https://github.com/priyanshsharmatech">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&lines=Full-Stack+Developer+%7C+Next.js+%26+MERN;I+build+AI-integrated+web+apps;Shipping+real-time%2C+production-ready+features" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=22D3EE&background=00000000&center=true&vCenter=true&width=760&height=44&lines=%3E+initializing+portfolio.exe...;%3E+Next.js+%7C+React+%7C+Node.js+%7C+TypeScript;%3E+building+AI-integrated+web+apps;%3E+real-time.+secure.+production-ready." alt="Typing animation" />
 </a>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-priyanshsharma--seven.vercel.app-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white)](https://priyanshsharma-seven.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyansh-sharma-4b5561265/)
-[![Email](https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:priyansh3112004@gmail.com)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-LAUNCH-22d3ee?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0b1020)](https://priyanshsharma-seven.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-818cf8?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1020)](https://www.linkedin.com/in/priyansh-sharma-4b5561265/)
+[![Email](https://img.shields.io/badge/EMAIL-TRANSMIT-e879f9?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b1020)](mailto:priyansh3112004@gmail.com)
 
-![Profile views](https://komarev.com/ghpvc/?username=priyanshsharmatech&label=Profile+views&color=0e75b6&style=flat)
+![Profile views](https://komarev.com/ghpvc/?username=priyanshsharmatech&label=VISITORS&color=22d3ee&style=flat-square&labelColor=0b1020)
 
 </div>
 
----
+<br/>
 
-## 👋 About Me
+<img src="assets/sec-pilot.svg" width="100%" alt="01 // PILOT PROFILE" />
 
-I'm a **full-stack developer from India** who builds fast, responsive web apps and turns AI models into products people can actually use. My work spans **Next.js, React, Node.js, and TypeScript**, backed by **PostgreSQL and MongoDB**, with **Gemini AI** powering features like support agents, content generation, and invoice automation.
+<div align="center">
+  <img src="assets/terminal.svg" width="100%" alt="Terminal output: full-stack developer who builds AI-integrated web apps" />
+</div>
 
-- 🏢 Recently worked as a **Web Developer Intern at IntelligenceX** (Jul – Oct 2026), shipping production features with Next.js, Prisma, and PostgreSQL
-- 🤖 Built **3 AI-integrated products** end-to-end: auth, dashboards, APIs, databases, and deployment
-- ⚡ Comfortable with **real-time data** (Convex), **secure auth** (Clerk, ScaleKit), and **embeddable widgets**
-- 🎓 B.Tech in Computer Science and Engineering (2025), plus **Oracle AI Foundations Associate** certified
-- 💼 **Open to full-stack and AI developer roles and internships**
+<br/>
 
----
+> **Mission statement:** turn AI models into polished, real-time products that people actually use.
 
-## 🛠️ Tech Stack
+- 🛰️ **Current orbit:** shipped production features as a **Web Developer Intern at IntelligenceX** (Jul – Oct 2026) with Next.js, Prisma, and PostgreSQL
+- 🤖 **Payload:** 3 AI-integrated products built end-to-end, covering auth, dashboards, APIs, databases, and deployment
+- ⚡ **Power systems:** real-time data (Convex), secure auth (Clerk, ScaleKit), and embeddable widgets
+- 🎓 **Academy:** B.Tech in Computer Science and Engineering (2025), **Oracle AI Foundations Associate** certified
+- 📡 **Signal:** open to **full-stack and AI developer roles and internships**
+
+<br/>
+
+<img src="assets/sec-arsenal.svg" width="100%" alt="02 // TECH ARSENAL" />
 
 <div align="center">
 
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=ts,js,java,html,css" alt="Languages" />
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind" alt="Frontend" />
-
-**Backend and Databases**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,prisma,postgres,mysql,mongodb" alt="Backend and databases" />
-
-**Tools**
-
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,vercel" alt="Tools" />
+<img src="https://skillicons.dev/icons?i=ts,js,java,html,css,react,nextjs,redux,tailwind,nodejs,express,prisma,postgres,mysql,mongodb,git,github,postman,vscode,vercel&perline=10&theme=dark" alt="Tech stack icons" />
 
 </div>
 
 <details>
-<summary><b>Full list (including AI, auth, and real-time tools)</b></summary>
+<summary><b>⟡ Expand full systems manifest (AI, auth, real-time and tools)</b></summary>
 
 <br/>
 
-| Area | Technologies |
+| Module | Technologies |
 |---|---|
 | **Languages** | TypeScript, JavaScript (ES6+), Java, SQL, HTML, CSS |
 | **Frameworks and Libraries** | Next.js, React.js, Redux Toolkit, Tailwind CSS |
@@ -69,15 +60,15 @@ I'm a **full-stack developer from India** who builds fast, responsive web apps a
 
 </details>
 
----
+<br/>
 
-## 🚀 Featured Projects
+<img src="assets/sec-missions.svg" width="100%" alt="03 // MISSION LOG" />
 
 <table>
   <tr>
     <td width="50%" valign="top">
 
-### 🤖 SahayakAI
+### 🤖 MISSION 01 · SahayakAI
 **B2B SaaS for embeddable AI support agents**
 
 Businesses deploy custom-trained AI support agents with minimal configuration, then drop them onto any site, including static HTML pages, with a single embeddable JavaScript widget.
@@ -89,13 +80,13 @@ Businesses deploy custom-trained AI support agents with minimal configuration, t
 
 `Next.js` `TypeScript` `React` `MongoDB` `Gemini AI` `OAuth` `Tailwind CSS`
 
-[![Live](https://img.shields.io/badge/Live_Demo-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white)](https://sahayak-ai-lilac.vercel.app/)
-[![Code](https://img.shields.io/badge/Source_Code-121013?style=for-the-badge&logo=github&logoColor=white)](https://github.com/priyanshsharmatech/SahayakAI)
+[![Live](https://img.shields.io/badge/LIVE-LAUNCH-22d3ee?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0b1020)](https://sahayak-ai-lilac.vercel.app/)
+[![Code](https://img.shields.io/badge/SOURCE-CODE-818cf8?style=for-the-badge&logo=github&logoColor=white&labelColor=0b1020)](https://github.com/priyanshsharmatech/SahayakAI)
 
 </td>
     <td width="50%" valign="top">
 
-### ✍️ Kreator
+### ✍️ MISSION 02 · Kreator
 **Full-stack AI-integrated blogging platform**
 
 A scalable blogging platform with real-time data sync and AI-assisted writing, built on the Next.js App Router.
@@ -103,19 +94,19 @@ A scalable blogging platform with real-time data sync and AI-assisted writing, b
 - Real-time synchronization with **Convex**
 - **Gemini AI** content generation and SEO optimization, increasing content creation speed by **50%**
 - Secure multi-factor authentication with **Clerk**
-- Global state management for a smooth user experience
+- Global state management across the app
 
 `Next.js` `React` `Tailwind CSS` `Gemini AI` `Clerk` `Convex`
 
-[![Live](https://img.shields.io/badge/Live_Demo-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white)](https://kreator-priyansh.vercel.app/)
-[![Code](https://img.shields.io/badge/Source_Code-121013?style=for-the-badge&logo=github&logoColor=white)](https://github.com/priyanshsharmatech/Kreator)
+[![Live](https://img.shields.io/badge/LIVE-LAUNCH-22d3ee?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0b1020)](https://kreator-priyansh.vercel.app/)
+[![Code](https://img.shields.io/badge/SOURCE-CODE-818cf8?style=for-the-badge&logo=github&logoColor=white&labelColor=0b1020)](https://github.com/priyanshsharmatech/Kreator)
 
 </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
 
-### 🧾 InvoSutra
+### 🧾 MISSION 03 · InvoSutra
 **AI-powered invoice automation system**
 
 A MERN application that automates client data extraction and invoice customization with Gemini AI, cutting manual data entry time by **70%**.
@@ -126,13 +117,13 @@ A MERN application that automates client data extraction and invoice customizati
 
 `Node.js` `Express.js` `MongoDB` `React` `Gemini AI`
 
-[![Live](https://img.shields.io/badge/Live_Demo-0ea5e9?style=for-the-badge&logo=render&logoColor=white)](https://invosutra.onrender.com/)
-[![Code](https://img.shields.io/badge/Source_Code-121013?style=for-the-badge&logo=github&logoColor=white)](https://github.com/priyanshsharmatech/InvoSutra)
+[![Live](https://img.shields.io/badge/LIVE-LAUNCH-22d3ee?style=for-the-badge&logo=render&logoColor=white&labelColor=0b1020)](https://invosutra.onrender.com/)
+[![Code](https://img.shields.io/badge/SOURCE-CODE-818cf8?style=for-the-badge&logo=github&logoColor=white&labelColor=0b1020)](https://github.com/priyanshsharmatech/InvoSutra)
 
 </td>
     <td width="50%" valign="top">
 
-### 📈 Results at a glance
+### 📈 MISSION RESULTS
 
 | Project | Impact |
 |---|---|
@@ -145,49 +136,57 @@ A MERN application that automates client data extraction and invoice customizati
   </tr>
 </table>
 
----
+<br/>
 
-## 💼 Experience
+<img src="assets/sec-records.svg" width="100%" alt="04 // FLIGHT RECORDS" />
 
-**Web Developer Intern, IntelligenceX** · *July 2026 – Oct 2026*
+**Web Developer Intern · IntelligenceX** &nbsp;`July 2026 – Oct 2026`
 
 - Developed responsive full-stack web apps with Next.js, React, TypeScript, and Tailwind CSS, shipping production-ready features
 - Integrated RESTful APIs for dynamic, real-time data handling and built reusable UI components
 - Implemented backend logic and database operations with Prisma and PostgreSQL, and optimized existing features for performance and reliability
 - Collaborated with a cross-functional team through Git-based workflows
 
----
+<br/>
 
-## 🏅 Certifications
-
-- [Career Edge – Young Professional Certification, Tata Consultancy Services (TCS)](https://github.com/priyanshsharmatech/Career-Edge---Young-Professional---TCS/blob/main/Priyansh_Sharma_TCS.pdf)
-- [AI Foundations Associate Certification, Oracle](https://catalog-education.oracle.com/ords/certview/sharebadge?id=738C409EBAB5D90D1B78152E4A6411BB31570EAE709746F98980F67580FFD835)
-
----
-
-## 📊 GitHub Stats
+<img src="assets/sec-telemetry.svg" width="100%" alt="05 // TELEMETRY" />
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=priyanshsharmatech&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshsharmatech&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=priyanshsharmatech&show_icons=true&include_all_commits=true&count_private=true&hide_border=false&bg_color=0b1020&title_color=22d3ee&icon_color=e879f9&text_color=c9d1d9&border_color=1e293b" alt="GitHub stats" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshsharmatech&layout=compact&langs_count=6&bg_color=0b1020&title_color=22d3ee&text_color=c9d1d9&border_color=1e293b" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com/?user=priyanshsharmatech&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com/?user=priyanshsharmatech&background=0b1020&ring=22d3ee&fire=e879f9&currStreakLabel=22d3ee&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e&stroke=1e293b&border=1e293b" alt="GitHub streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=priyanshsharmatech&bg_color=0b1020&color=22d3ee&line=818cf8&point=e879f9&area=true&area_color=818cf8&hide_border=true&title_color=22d3ee" width="100%" alt="Contribution activity graph" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/priyanshsharmatech/priyanshsharmatech/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/priyanshsharmatech/priyanshsharmatech/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/priyanshsharmatech/priyanshsharmatech/output/github-snake-dark.svg" width="100%" />
+</picture>
 
 </div>
 
----
+<br/>
 
-## 🤝 Let's Connect
+<img src="assets/sec-clearances.svg" width="100%" alt="06 // CLEARANCES" />
 
-I'm happy to talk about **full-stack development, AI-powered features, and real-time apps**, or to collaborate on something interesting.
+- 🛡️ [Career Edge – Young Professional Certification, Tata Consultancy Services (TCS)](https://github.com/priyanshsharmatech/Career-Edge---Young-Professional---TCS/blob/main/Priyansh_Sharma_TCS.pdf)
+- 🛡️ [AI Foundations Associate Certification, Oracle](https://catalog-education.oracle.com/ords/certview/sharebadge?id=738C409EBAB5D90D1B78152E4A6411BB31570EAE709746F98980F67580FFD835)
+
+<br/>
+
+<img src="assets/sec-comms.svg" width="100%" alt="07 // OPEN COMMS" />
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-priyansh3112004@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:priyansh3112004@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-priyansh--sharma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/priyansh-sharma-4b5561265/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white)](https://priyanshsharma-seven.vercel.app/)
+Happy to talk about **full-stack development, AI-powered features, and real-time apps**, or to team up on something ambitious.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="Footer" />
+[![Email](https://img.shields.io/badge/EMAIL-priyansh3112004@gmail.com-e879f9?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0b1020)](mailto:priyansh3112004@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-priyansh--sharma-818cf8?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1020)](https://www.linkedin.com/in/priyansh-sharma-4b5561265/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-VISIT-22d3ee?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0b1020)](https://priyanshsharma-seven.vercel.app/)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1b0b3d,50:0a1030,100:03040c&height=110&section=footer" width="100%" alt="" />
 
 </div>
