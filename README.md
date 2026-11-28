@@ -98,7 +98,7 @@ A scalable blogging platform with real-time data sync and AI-assisted writing, b
 
 `Next.js` `React` `Tailwind CSS` `Gemini AI` `Clerk` `Convex`
 
-[![Live](https://img.shields.io/badge/LIVE-LAUNCH-22d3ee?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0b1020)](https://kreator-priyansh.vercel.app/)
+[![Live](https://img.shields.io/badge/LIVE-LAUNCH-22d3ee?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0b1020)](https://kreator-one.vercel.app/)
 [![Code](https://img.shields.io/badge/SOURCE-CODE-818cf8?style=for-the-badge&logo=github&logoColor=white&labelColor=0b1020)](https://github.com/priyanshsharmatech/Kreator)
 
 </td>
